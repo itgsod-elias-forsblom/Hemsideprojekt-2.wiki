@@ -6,4 +6,4 @@ Jag ska göra en hemsida till en stor kommunal grundskola, skolan har över 1000
 ## Målgrupp
 Den största målgruppen är en mängd barn, mellan åldrarna 6-15år. En mindre målgrupp är barnens föräldrar samt även lärarna i skolan. 
 
-Gemensamt för alla är att få information från skolan, och om skolan. Det kan vara allt ifrån att hitta till schemat eller att ta reda på hur skolan ser ut.
+Gemensamt för alla är att få information från skolan, och om skolan. Det kan vara allt ifrån att hitta till schemat eller att ta reda på hur skolan ser ut. 
