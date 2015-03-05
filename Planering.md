@@ -10,4 +10,5 @@ Gemensamt för alla är att få information från skolan, och om skolan. Det kan
 
 Vissa barn som eventuellt vill börja i skolan kanske även vill hitta information om skolan ut ifall skolan är något för dem. Och föräldrar till barnen kanske vill veta att det är en trygg miljö med bra lärare och dylikt.
 
+Eleverna kommer antagligen vilja se vad som serveras i skolan också.
 ## Personas
