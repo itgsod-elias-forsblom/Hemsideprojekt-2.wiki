@@ -2,6 +2,7 @@
 
 ## Kundbeskrivning
 Jag ska göra en hemsida till en stor kommunal grundskola, skolan har över 1000 elever och därför måste hemsidan kunna nå ut till en otroligt stor mängd målgrupper. Skolan erbjuder flertalet sportprofiler, bland annat innebandy, fotboll och handboll.
+Hemsidan de har för nuläget är icke fungerande och saknar en massa viktiga funktioner. Därför vill skolan ha en ny, som är vettigare för eleverna.
 
 ## Målgrupp
 Den största målgruppen är en mängd barn, mellan åldrarna 12-15år. En mindre målgrupp är barnens föräldrar samt även lärarna i skolan. 
