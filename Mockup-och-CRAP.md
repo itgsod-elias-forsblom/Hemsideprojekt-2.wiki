@@ -13,3 +13,10 @@
 ### Matsedel
 ![](http://i.gyazo.com/94102ff60d39bf16c5c5a2828a140c44.png)
 
+
+### Varför?
+Jag har valt att göra en väldigt simpel sida, det ska funka för både äldre mammor och pappor som inte har något it-kunskap överhuvudtaget och ändå vill kunna navigera sidan, samt för unga elever som kanske inte påbörjat sitt dataanvändande till det fullaste än, och där av inte är så insatta i hur det fungerar på en hemsida om den hade haft en mängd kluriga funktioner.
+
+Allting på sidan är centrerat för att det ska vara lättförståeligt, samtidigt som hela menybaren sitter ihop, och ALLTID på samma ställer för att inte göra det krångligt. Alla knappar har samma form och samma färg, samtidigt som sidan aldrig ändrar utseende egentligen, utöver att man kan få fram olika funktioner.
+
+Sidans färg kommer att vara ett monokromt blått färgschema för att spegla sidans "enkelhet" och för att inte förvirra med en massa "läskiga" färgkombinationer.
