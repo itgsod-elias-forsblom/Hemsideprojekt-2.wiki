@@ -22,5 +22,5 @@ Allting på sidan är centrerat för att det ska vara lättförståeligt, samtid
 ## Färgschema
 Sidans färg kommer att vara ett monokromt blått färgschema för att spegla sidans "enkelhet" och för att inte förvirra med en massa "läskiga" färgkombinationer.
 ### Ändringar
-Det monokroma blåa färgschemat såg inte alls lika bra ut i "verkligheten" som på färgpaletten. Det var även väldigt svårt att få färgerna att fungera tillsammans tillräckligt bra för att kunna urskilja vad som hör ihop respektive inte. Därför valde jag att istället gå efter ett monokromt grått färgschema då jag anser att det såg mycket bättre ut. Det var även lättare att få det att fungera tillsammans på hemsidan.
+Det monokroma blåa färgschemat såg inte alls lika bra ut i "verkligheten" som på färgpaletten. Det var även väldigt svårt att få färgerna att fungera tillsammans tillräckligt bra för att kunna urskilja vad som hör ihop respektive inte. Därför valde jag att istället gå efter ett monokromt blått färgschema men med mycket mer grått involverat. färgschema då jag anser att det såg mycket bättre ut. Det var även lättare att få det att fungera tillsammans på hemsidan.
 
